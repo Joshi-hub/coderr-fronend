@@ -161,6 +161,28 @@ main {
     flex-direction: row !important;
 }
 
+.privacy-content {
+    max-width: 800px;
+    margin: 0 auto;
+    text-align: left;
+    line-height: 1.6;
+    padding: 20px;
+}
+.privacy-content h2 {
+    margin-top: 30px;
+    margin-bottom: 10px;
+    color: var(--prime-color); 
+}
+.privacy-content h3 {
+    margin-top: 20px;
+}
+.privacy-content p, .privacy-content ul {
+    margin-bottom: 15px;
+}
+.privacy-content ul {
+    padding-left: 20px;
+}
+
 @media screen and (max-width: 480px) {
     .f_d_r_resp_c {
         flex-direction: column !important;
